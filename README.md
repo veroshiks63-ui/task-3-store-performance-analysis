@@ -44,18 +44,18 @@ It was completed as part of the Data Analytics Mentorship Programme (RDAMP). My 
 
 ## Project Deliverable
 
-### Analysis Notebook:
+**Analysis Notebook:**
 
-"Mega_Supermart_Question1_Analysis.ipynb"
+[Mega_Supermart_Question1_Analysis.ipynb](Mega_Supermart_Question1_Analysis.ipynb)
 
 The notebook contains my Question 1 analysis and supporting work.
 
-### Individual Contribution
+## Individual Contribution
 
-Programme: Data Analytics Mentorship Programme (RDAMP)
-Group: Group 3
-Role: Member 2
-Responsibility: Question 1 – Store Performance Analysis
+- **Programme:** Data Analytics Mentorship Programme (RDAMP)
+- **Group:** Group 3
+- **Role:** Member 2
+- **Responsibility:** Question 1 – Store Performance Analysis
 
 This project demonstrates my practical application of Python-based data analysis, business interpretation and evidence-based decision-making.
 
