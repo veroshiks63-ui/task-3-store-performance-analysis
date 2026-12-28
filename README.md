@@ -65,9 +65,9 @@ This project demonstrates my practical application of Python-based data analysis
 
 Aspiring Data Analyst | Data Science Learner
 
-"GitHub Profile" (https://github.com/veroshiks63-ui)
+[GitHub Profile](https://github.com/veroshiks63-ui)
 
-"LinkedIn Profile" (https://www.linkedin.com/in/veronica-gitau-737881278)
+[LinkedIn Profile](https://www.linkedin.com/in/veronica-gitau-737881278/)
 
 ---
 
