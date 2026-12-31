@@ -44,6 +44,16 @@ It was completed as part of the Data Analytics Mentorship Programme (RDAMP). My 
 
 ## Project Deliverable
 
+### Supporting Outputs
+
+The `outputs/` folder contains the
+supporting CSV files generated during
+the Question 1 analysis.
+
+The `visualisations/` folder contains
+charts illustrating store performance,
+sales trends and comparisons.
+
 **Analysis Notebook:**
 
 [Mega_Supermart_Question1_Analysis.ipynb](Mega_Supermart_Question1_Analysis.ipynb)
